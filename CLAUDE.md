@@ -43,6 +43,8 @@ Ces consignes valent pour **chaque modification**, même minime (une phrase, une
 - Mariages : repas uniquement par notre chef (pas de traiteur extérieur pour l’instant), fête jusqu’à 4 h, acompte de 30 %.
 - Nom unique : « Château d’Herbelon ». « HAPPY SHELTER HERBELON » seulement dans les mentions légales. Plus de coliving ni de coworking.
 - Hôtel non classé : n’afficher aucune étoile.
+- Séminaires : le château **n’est pas privatisé par défaut** (d’autres groupes peuvent être accueillis en même temps) ; la privatisation complète se demande et se chiffre dans le devis (décision d’Étienne du 30/11). Mariages, retraites et week-ends entre proches restent privatisés.
+- Cheminée : on peut parler de la grande cheminée du salon, mais pas d’un feu allumé (« au coin du feu », « feu qui crépite ») : elle n’est pas allumée pour le moment (30/11).
 - Ton : direct, concret, chaleureux, vouvoiement. Mots à éviter : niché, écrin, havre de paix, cadre exceptionnel, unique, prestigieux, magique, « n’hésitez pas », « chez des amis ».
 - Ne jamais publier l’adresse e-mail personnelle d’Étienne : seulement contact@chateaudherbelon.com.
 - Le positionnement complet est dans le projet Claude « Chateau d’Herbelon » (`claude/positionnement-externe.md`).
