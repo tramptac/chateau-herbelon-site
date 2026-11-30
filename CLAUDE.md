@@ -27,6 +27,7 @@ Ces consignes valent pour **chaque modification**, même minime (une phrase, une
 - **Page Les chambres** (`/chambres/`, `/en/rooms/`, vue `chambres`) : une fiche par chambre (id = nom de la chambre, ex. `#magnolia`), le tableau récapitulatif, les filtres. Pour ajouter une photo : une balise `img` de plus dans le `.slides-track` de la chambre. Pour pointer vers une chambre depuis une autre page : `href="#chambres~magnolia"`. Pas de prix sur cette page (ils sont sur L’été).
 - **Réservation des chambres** : widget Sirvoy (formulaire 819bf40422ee1455), chargé uniquement sur la page L’été.
 - **Formulaire de contact** : Web3Forms (clé dans `js/site.js`).
+- **Plaquette séminaires en PDF** : `documents/plaquette-seminaires-chateau-herbelon.pdf`, liée en haut et en bas de la page Séminaires (30/11). Elle est exportée de la plaquette Claude Design (voir la note `claude/plaquettes.md` du projet) : à régénérer et remplacer dès que la plaquette change. La plaquette mariages n’est pas encore en ligne (Étienne attend).
 
 ## Design : rester cohérent
 

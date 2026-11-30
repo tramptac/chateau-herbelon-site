@@ -709,7 +709,7 @@ html[lang="en"] .door-verb { font-size: min(2.25rem, 13.6cqi); }
 .specimen-facts dt { font-size: 0.85rem; font-weight: 500; color: var(--soft); }
 .specimen-facts dd { margin: 0; font-size: 0.95rem; }
 .specimen-story { margin-top: 16px; font-size: 0.95rem; line-height: 1.6; color: var(--soft); max-width: none; }
-.cta-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 @media (max-width: 860px) {
   .specimen, .specimen:nth-child(even) { grid-template-columns: minmax(0, 1fr); }
   .specimen:nth-child(even) .specimen-media { order: 0; }
