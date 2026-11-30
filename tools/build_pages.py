@@ -34,7 +34,7 @@ PAGES = {
     "accueil": ("", "Château d’Herbelon, au bord du lac de Monteynard",
         "Château de plus de 400 ans à 40 min de Grenoble. Séminaires, mariages, retraites ; l’été : hôtel, restaurant et guinguette au bord du lac."),
     "seminaires": ("seminaires", "Séminaire au vert près de Grenoble, face au lac · Château d’Herbelon",
-        "Séminaire résidentiel ou journée d’étude en Isère : le château entier pour votre équipe, de 10 à 100 personnes, au bord du lac de Monteynard. Dès 85 € HT."),
+        "Séminaire résidentiel ou journée d’étude en Isère, de 10 à 100 personnes, au bord du lac de Monteynard. Privatisation possible. Dès 85 € HT."),
     "mariages": ("mariages", "Mariage dans un château au bord du lac, Isère · Château d’Herbelon",
         "Le château à vous tout le week-end, jusqu’à 150 invités, 39 couchages. Dès 4 500 € en hiver. De septembre à juin, hiver compris."),
     "ete": ("ete", "Hôtel au bord du lac de Monteynard, juillet-août · Château d’Herbelon",
@@ -66,7 +66,7 @@ JSONLD = {
             "@type": ["Hotel", "EventVenue"],
             "@id": DOMAIN + "/#chateau",
             "name": "Château d’Herbelon",
-            "description": "Château de plus de 400 ans au bord du lac de Monteynard, à 40 minutes au sud de Grenoble. De septembre à juin, privatisé pour des séminaires, mariages, retraites et week-ends entre proches, de 10 à 100 personnes. En juillet et août : hôtel, restaurant et guinguette ouverts à tous.",
+            "description": "Château de plus de 400 ans au bord du lac de Monteynard, à 40 minutes au sud de Grenoble. De septembre à juin, séminaires de 10 à 100 personnes, et château privatisé pour les mariages, retraites et week-ends entre proches. En juillet et août : hôtel, restaurant et guinguette ouverts à tous.",
             "url": DOMAIN + "/",
             "telephone": "+33 4 58 00 88 95",
             "email": "contact@chateaudherbelon.com",
@@ -126,7 +126,7 @@ PAGES_EN = {
     "accueil": ("en", "Château d’Herbelon, a château on Lake Monteynard near Grenoble",
         "A 400-year-old château 40 minutes from Grenoble. Offsites, weddings and retreats; in summer, a hotel, restaurant and guinguette by the lake."),
     "seminaires": ("en/offsites", "Team offsite by a lake near Grenoble, French Alps · Château d’Herbelon",
-        "Overnight offsite or day meeting in the French Alps: the whole château for your team, 10 to 100 people, on Lake Monteynard. From €85 excl. VAT."),
+        "Overnight offsite or day meeting in the French Alps: a château for your team, 10 to 100 people, on Lake Monteynard. Exclusive use available. From €85 excl. VAT."),
     "mariages": ("en/weddings", "Lakeside château wedding venue, French Alps · Château d’Herbelon",
         "The château for the whole weekend, up to 150 guests, sleeps 39. From €4,500 in winter. Weddings from September to June."),
     "ete": ("en/summer", "Château hotel on Lake Monteynard, July–August · Château d’Herbelon",
@@ -325,7 +325,7 @@ def build():
             if lang == "en":
                 for node in ld["@graph"]:
                     if node.get("@id", "").endswith("#chateau"):
-                        node["description"] = "A château over 400 years old on Lake Monteynard, 40 minutes south of Grenoble, France. From September to June it is booked whole for offsites, weddings, retreats and family weekends, for 10 to 100 people. In July and August: hotel, restaurant and guinguette open to all."
+                        node["description"] = "A château over 400 years old on Lake Monteynard, 40 minutes south of Grenoble, France. From September to June it hosts offsites for 10 to 100 people, and is booked whole for weddings, retreats and family weekends. In July and August: hotel, restaurant and guinguette open to all."
             blocks = [ld]
             fq = faq_jsonld(out)
             if fq:
