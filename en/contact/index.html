@@ -83,12 +83,14 @@
         <form class="form" id="contact-form" novalidate>
           <div class="field full">
             <label for="f-topic">What are you planning?</label>
-            <select id="f-topic" name="topic">
+            <select id="f-topic" name="topic" required>
+              <option value="" selected>Choose…</option>
               <option value="seminaire">An offsite or meeting</option>
               <option value="retraite">A retreat or residency</option>
               <option value="mariage">A wedding</option>
               <option value="ete">A summer stay (July-August)</option>
               <option value="proches">A weekend with family or friends</option>
+              <option value="partenariat">Offer a service or a partnership</option>
               <option value="autre">Something else</option>
             </select>
           </div>
@@ -99,7 +101,7 @@
           <div class="field"><label for="f-phone">Phone (optional)</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
           <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="field full"><label for="f-msg">Your plans, in a few lines</label><textarea id="f-msg" name="message"></textarea></div>
-          <div class="field full form-send"><button class="btn btn-main" type="submit">Send my request</button><p class="form-privacy">We only use your details to reply to you. See our &lt;a href="../../en/privacy/"&gt;privacy policy&lt;/a&gt;.</p></div>
+          <div class="field full form-send"><button class="btn btn-main" type="submit">Send my request</button><p class="form-privacy">We only use your details to reply to you. See our <a href="../../en/privacy/">privacy policy</a>.</p></div>
           <p class="form-status" id="form-status" role="status" hidden></p>
         </form>
       </div>
@@ -159,6 +161,6 @@
   </div>
 </footer>
 
-<script src="../../js/site.js?v=eca3d3b9"></script>
+<script src="../../js/site.js?v=b61074ee"></script>
 </body>
 </html>

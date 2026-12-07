@@ -264,7 +264,7 @@ def apply_lang(html, lang):
         cs, ce = find_close(html, tag, m.end())
         inner = html[m.end():cs]
         if lang == "en":
-            inner = en.replace("&quot;", '"').replace("&#39;", "'").replace("&amp;", "&")
+            inner = en.replace("&quot;", '"').replace("&#39;", "'").replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
         out.append(inner)
         i = cs  # le reste (fermeture comprise) est traité au tour suivant
     return "".join(out)

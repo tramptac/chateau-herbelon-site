@@ -83,12 +83,14 @@
         <form class="form" id="contact-form" novalidate>
           <div class="field full">
             <label for="f-topic">Vous venez pour</label>
-            <select id="f-topic" name="topic">
+            <select id="f-topic" name="topic" required>
+              <option value="" selected>Choisissez…</option>
               <option value="seminaire">Un séminaire</option>
               <option value="retraite">Une retraite ou une résidence</option>
               <option value="mariage">Un mariage</option>
               <option value="ete">Un séjour d’été (juillet-août)</option>
               <option value="proches">Un week-end en famille ou entre amis</option>
+              <option value="partenariat">Proposer un service ou un partenariat</option>
               <option value="autre">Autre chose</option>
             </select>
           </div>
@@ -159,6 +161,6 @@
   </div>
 </footer>
 
-<script src="../js/site.js?v=eca3d3b9"></script>
+<script src="../js/site.js?v=b61074ee"></script>
 </body>
 </html>

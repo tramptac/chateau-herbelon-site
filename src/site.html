@@ -1338,12 +1338,14 @@
         <form class="form" id="contact-form" novalidate>
           <div class="field full">
             <label for="f-topic" data-en="What are you planning?">Vous venez pour</label>
-            <select id="f-topic" name="topic">
+            <select id="f-topic" name="topic" required>
+              <option value="" data-en="Choose…" selected>Choisissez…</option>
               <option value="seminaire" data-en="An offsite or meeting">Un séminaire</option>
               <option value="retraite" data-en="A retreat or residency">Une retraite ou une résidence</option>
               <option value="mariage" data-en="A wedding">Un mariage</option>
               <option value="ete" data-en="A summer stay (July-August)">Un séjour d’été (juillet-août)</option>
               <option value="proches" data-en="A weekend with family or friends">Un week-end en famille ou entre amis</option>
+              <option value="partenariat" data-en="Offer a service or a partnership">Proposer un service ou un partenariat</option>
               <option value="autre" data-en="Something else">Autre chose</option>
             </select>
           </div>

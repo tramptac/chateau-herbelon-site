@@ -195,6 +195,7 @@
   var MSG = {
     proto: ["Maquette\u00a0: ce formulaire n’envoie encore rien. Écrivez-nous à contact@chateaudherbelon.com ou appelez le 04\u00a058\u00a000\u00a088\u00a095.", "Prototype: this form doesn’t send anything yet. Email contact@chateaudherbelon.com or call +33 4 58 00 88 95."],
     missing: ["Indiquez votre nom et une adresse e-mail valide pour que nous puissions vous répondre.", "Please give your name and a valid email address so we can reply."],
+    topic: ["Choisissez ce qui vous amène dans la liste « Vous venez pour ».", "Please choose what you are planning in the list at the top of the form."],
     sending: ["Envoi en cours…", "Sending…"],
     ok: ["Merci, votre demande est bien partie. Nous vous répondons sous 48\u00a0heures.", "Thank you, your request has been sent. We’ll reply within 48 hours."],
     error: ["L’envoi n’a pas abouti. Réessayez, ou écrivez-nous à contact@chateaudherbelon.com.", "Your request couldn’t be sent. Please try again, or email contact@chateaudherbelon.com."]
@@ -205,7 +206,7 @@
     var status = document.getElementById("form-status");
     status.textContent = statusText();
     status.hidden = false;
-    status.classList.toggle("is-error", st === "missing" || st === "error");
+    status.classList.toggle("is-error", st === "missing" || st === "topic" || st === "error");
   }
   if (form) {
     try {
@@ -220,10 +221,12 @@
     var name = form.elements.name.value.trim(), email = form.elements.email.value.trim();
     if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { setStatus("missing"); return; }
     if (form.elements.botcheck.checked) return;
+    if (!form.elements.topic.value) { setStatus("topic"); form.elements.topic.focus(); return; }
     var topic = form.elements.topic.options[form.elements.topic.selectedIndex].text;
+    var pitch = form.elements.topic.value === "partenariat";
     var data = {
       access_key: FORM_KEY,
-      subject: "Site : demande « " + topic + " » de " + name,
+      subject: pitch ? "Site : proposition commerciale de " + name : "Site : demande « " + topic + " » de " + name,
       from_name: "Site du Château d’Herbelon",
       replyto: email,
       "Vous venez pour": topic,
