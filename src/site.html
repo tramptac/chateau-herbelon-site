@@ -708,6 +708,7 @@
         <ul class="chips">
           <li data-en="Wing foiling">Wingfoil</li><li data-en="Kitesurfing">Kitesurf</li><li data-en="Windsurfing">Planche à voile</li><li data-en="Paddleboarding">Paddle</li><li data-en="Cycling">Vélo</li><li data-en="Hiking">Randonnée</li><li data-en="Himalayan footbridges">Passerelles himalayennes</li>
         </ul>
+        <a class="btn btn-line" href="#vent" data-en="Check the wind on the lake">Consulter le vent du lac</a>
         <p class="muted" data-en="Working while you’re away? Reliable wifi, quiet places to work and a spot for your video calls.">Vous travaillez aussi pendant vos vacances ? Un wifi fiable, des espaces au calme et un endroit pour vos visios.</p>
       </div>
       <img class="photo tall" src="images/travailler-lac.jpg" alt="Une vacancière travaille sur son ordinateur sous la pergola, face au lac couvert de voiles" style="object-position:36% 50%" loading="lazy">
@@ -1329,6 +1330,64 @@
 </div>
 
 <!-- =================== CONTACT =================== -->
+<div class="view" data-view="vent" hidden>
+  <section class="section on-dark vt">
+    <div class="wrap">
+      <div class="vt-head">
+        <h1 class="d2" tabindex="-1" data-en="The wind on the lake, right now">Le vent du lac, en ce moment</h1>
+        <p class="lede" data-en="Measured by the sailing club’s anemometer, a short walk from the château. And while you wait for the wind, a little game: the kite follows the real wind.">Mesuré par l’anémomètre du club de voile, à deux pas du château. Et en attendant le vent, un petit jeu : le kite suit le vent réel.</p>
+      </div>
+      <div class="vt-grid">
+        <div class="vt-console">
+          <div class="vt-bezel">
+            <p class="vt-status"><span><i class="vt-led off" id="vt-led"></i><span id="vt-src" data-en="Reading the wind…">Lecture du vent…</span></span><span id="vt-best" data-en="Best 0">Record 0</span></p>
+            <canvas id="vt-screen" width="168" height="224" tabindex="0" aria-label="Écran du jeu : le lac de Monteynard vu du ciel. Flèches gauche et droite pour tourner, bas pour cranter, espace pour sauter."></canvas>
+          </div>
+          <div class="vt-pad">
+            <button type="button" id="vt-l" data-en="↺ Left">↺ Gauche</button>
+            <button type="button" id="vt-c" data-en="Edge">Cranter</button>
+            <button type="button" id="vt-j" class="vt-go" data-en="Jump">Sauter</button>
+            <button type="button" id="vt-r" data-en="Right ↻">Droite ↻</button>
+          </div>
+          <button type="button" id="vt-sim" class="vt-sim" hidden data-en="No wind? Simulate 18 km/h">Pas de vent ? Simuler 18 km/h</button>
+          <p class="vt-brand"><b>Herbelon</b><span data-en="Kite · model 1962">Kite · modèle 1962</span></p>
+        </div>
+        <div class="vt-side">
+          <div class="vt-wind" aria-live="polite">
+            <svg class="vt-dial" viewBox="-60 -60 120 120" aria-hidden="true">
+              <circle r="56" fill="none" stroke="currentColor" stroke-opacity=".35"></circle>
+              <g class="vt-card" text-anchor="middle"><text y="-40">N</text><text x="44" y="4">E</text><text y="48">S</text><text x="-44" y="4" data-en="W">O</text></g>
+              <g id="vt-arrow"><path d="M0 -34 L9 10 L0 4 L-9 10 Z" fill="currentColor"></path><path d="M0 4 L0 34" stroke="currentColor" stroke-width="3"></path></g>
+            </svg>
+            <div>
+              <p class="vt-big"><span id="vt-spd">–</span> <small>km/h</small></p>
+              <p class="vt-facts" id="vt-facts" data-en="Reading the anemometer…">Lecture de l’anémomètre…</p>
+            </div>
+            <p class="vt-verdict" id="vt-verdict"></p>
+          </div>
+          <div class="vt-rules">
+            <h2 class="d3" data-en="How to play">Comment jouer</h2>
+            <dl>
+              <dt>← →</dt><dd data-en="Turn. The kite pulls well across the wind and stalls when facing it.">Tourner. Le kite tire bien en travers du vent, mais cale face à lui.</dd>
+              <dt data-en="↓ Edge">↓ Cranter</dt><dd data-en="Board on its edge: you point closer to the wind, a little slower.">Planche sur la carre : on remonte plus près du vent, un peu moins vite.</dd>
+              <dt data-en="Shore">La rive</dt><dd data-en="Touch it and you wipe out.">La toucher, c’est la chute.</dd>
+              <dt data-en="Turns">Demi-tour</dt><dd data-en="Cross to the other side of the wind: +30, or +60 when tacking into the wind.">Passer de l’autre côté du vent : +30, ou +60 en virant face au vent.</dd>
+              <dt data-en="Space">Espace</dt><dd data-en="Jump. Spin in the air for 180, 360, 540… The board carries your momentum round with it; land at 180° and you ride switch. Land sideways and you wipe out.">Sauter. Tournez en l’air pour enchaîner 180, 360, 540… La planche entraîne l’élan dans sa rotation ; à 180°, on retombe en switch. De travers, c’est la chute.</dd>
+              <dt data-en="Combo">Combo</dt><dd data-en="Tricks and turns less than 4 seconds apart: x2, x3…">Figures et demi-tours à moins de 4 secondes d’écart : x2, x3…</dd>
+              <dt data-en="La Mira">La Mira</dt><dd data-en="The lake’s pleasure boat runs up and down the middle of the lake; an arrow shows when it’s near. Over it, +300; into it, a wipeout.">Le bateau de promenade fait ses allers-retours au milieu du lac ; une flèche signale quand il approche. Par-dessus, +300 ; dedans, chute.</dd>
+              <dt data-en="Platform">La plateforme</dt><dd data-en="In front of the château, a waiter waits on the floating platform: lemonade, energy back to 100% and +150. He goes back up for more, then returns.">Devant le château, un serveur attend sur la plateforme flottante : citronnade, forme à 100 % et +150. Il remonte la chercher, puis revient.</dd>
+              <dt data-en="No wind">Pas de vent</dt><dd data-en="No kite. Simulate some wind with the button, or jump in the water… and see who turns up.">Pas de kite. Simulez du vent avec le bouton, ou partez à la nage… et voyez qui arrive.</dd>
+            </dl>
+          </div>
+          <p class="vt-cta"><strong data-en="Want to try it for real?">Envie d’essayer pour de vrai ?</strong> <span data-en="The SRVG sailing club’s school is right next to the château: lessons and gear hire. &lt;a href=&quot;https://srvgmonteynard.fr/&quot;&gt;srvgmonteynard.fr&lt;/a&gt;">L’école de voile du club SRVG est juste à côté du château : cours et location. <a href="https://srvgmonteynard.fr/">srvgmonteynard.fr</a></span></p>
+          <p class="vt-credit" data-en="Wind data (c) contributors of the &lt;a href=&quot;https://www.openwindmap.org/&quot;&gt;OpenWindMap wind network&lt;/a&gt;, “Lac de Monteynard” station of the SRVG club. Lake outline © &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot;&gt;OpenStreetMap&lt;/a&gt; contributors. Château enlarged, not to scale.">Wind data (c) contributors of the <a href="https://www.openwindmap.org/">OpenWindMap wind network</a>, balise « Lac de Monteynard » du club SRVG. Contour du lac © les contributeurs d’<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Château agrandi, pas à l’échelle.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script src="js/vent.js" defer></script>
+</div>
+
 <div class="view" data-view="contact" hidden>
   <section class="vh">
     <div class="wrap split" style="align-items:start">

@@ -17,6 +17,7 @@ Les prix ci-dessous sont des prix « à partir de » ; le devis (une page, envoy
 - [Restaurant et guinguette](https://www.chateaudherbelon.com/restaurant/) : en juillet et août, ouverts à tous ; restaurant le jeudi, le vendredi et le samedi de 18 h à 22 h, le samedi et le dimanche de 12 h à 14 h, fermé du lundi au mercredi ; carte courte de produits locaux sur une terrasse abritée de 40 couverts face au lac, et un bar en plein air sous les arbres. Réservation par téléphone.
 - [Le château](https://www.chateaudherbelon.com/le-chateau/) : histoire depuis le XVIe siècle, les 13 chambres (chacune avec sa salle de bain, de 2 à 6 personnes : avec un lien vers la page Les chambres), les espaces (caves voûtées de 220 m², trois salons de 60 m², salle d’activité de 60 m² au premier étage, parc de 3 000 m²), l’accès.
 - [Les chambres](https://www.chateaudherbelon.com/chambres/) : les 13 chambres une par une, chacune portant le nom d’une plante et le caractère d’une femme de la maison (Marguerite, Capucine, Iris, Cyprès de Lambert, Valériane, Camélia, Gentiane, Albizia, Dahlia, la suite Herbelon, Trèfle, Magnolia, Églantine) : photos, nombre de personnes (2 à 6), lits, vue (parc, lac ou cour), salle de bain, étage, puis un tableau récapitulatif. Prix des chambres sur la page L’été.
+- [Le vent du lac](https://www.chateaudherbelon.com/vent/) : vent moyen, rafales et direction mesurés en direct au lac de Monteynard par la balise du club de voile SRVG (réseau OpenWindMap), mis à jour toutes les quelques minutes, avec un petit jeu de kite qui suit le vent réel. Lien depuis la page L’été.
 - [Contact](https://www.chateaudherbelon.com/contact/) : formulaire de demande de devis ; réponse dans la journée.
 
 ## Questions fréquentes
@@ -30,7 +31,7 @@ Les prix ci-dessous sont des prix « à partir de » ; le devis (une page, envoy
 
 ## English pages
 
-- [Home](https://www.chateaudherbelon.com/en/) · [Offsites](https://www.chateaudherbelon.com/en/offsites/) · [Weddings](https://www.chateaudherbelon.com/en/weddings/) · [Family weekends](https://www.chateaudherbelon.com/en/family-weekends/) · [Retreats](https://www.chateaudherbelon.com/en/retreats/) · [Summer hotel](https://www.chateaudherbelon.com/en/summer/) · [Restaurant](https://www.chateaudherbelon.com/en/restaurant/) · [The château](https://www.chateaudherbelon.com/en/the-chateau/) · [Rooms](https://www.chateaudherbelon.com/en/rooms/) · [Contact](https://www.chateaudherbelon.com/en/contact/)
+- [Home](https://www.chateaudherbelon.com/en/) · [Offsites](https://www.chateaudherbelon.com/en/offsites/) · [Weddings](https://www.chateaudherbelon.com/en/weddings/) · [Family weekends](https://www.chateaudherbelon.com/en/family-weekends/) · [Retreats](https://www.chateaudherbelon.com/en/retreats/) · [Summer hotel](https://www.chateaudherbelon.com/en/summer/) · [Restaurant](https://www.chateaudherbelon.com/en/restaurant/) · [The château](https://www.chateaudherbelon.com/en/the-chateau/) · [Rooms](https://www.chateaudherbelon.com/en/rooms/) · [Live wind](https://www.chateaudherbelon.com/en/wind/) · [Contact](https://www.chateaudherbelon.com/en/contact/)
 
 ## Informations légales
 

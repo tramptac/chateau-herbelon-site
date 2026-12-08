@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var VIEWS = ["accueil", "seminaires", "ete", "restaurant", "mariages", "proches", "retraites", "chateau", "chambres", "contact", "mentions", "confidentialite"];
+  var VIEWS = ["accueil", "seminaires", "ete", "restaurant", "mariages", "proches", "retraites", "chateau", "chambres", "contact", "mentions", "confidentialite", "vent"];
   var views = Array.prototype.slice.call(document.querySelectorAll(".view"));
   var navLinks = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
   var nav = document.getElementById("nav");
@@ -15,7 +15,7 @@
   /* ---------- Vues ---------- */
   /* Chaque vue a sa propre page (/seminaires/, /mariages/…) : la page dit laquelle elle affiche.
      Les anciens liens en « #seminaires » renvoient vers la bonne adresse. */
-  var SLUGS = { accueil: "", seminaires: "seminaires", ete: "ete", restaurant: "restaurant", mariages: "mariages", proches: "entre-proches", retraites: "retraites", chateau: "le-chateau", chambres: "chambres", contact: "contact", mentions: "mentions-legales", confidentialite: "confidentialite" };
+  var SLUGS = { accueil: "", seminaires: "seminaires", ete: "ete", restaurant: "restaurant", mariages: "mariages", proches: "entre-proches", retraites: "retraites", chateau: "le-chateau", chambres: "chambres", contact: "contact", mentions: "mentions-legales", confidentialite: "confidentialite", vent: "vent" };
   var ROOT = document.documentElement.getAttribute("data-root") || "./";
   var legacy = (location.hash || "").replace("#", "");
   if (VIEWS.indexOf(legacy) >= 0 && document.documentElement.getAttribute("data-page") && document.documentElement.lang !== "en") {

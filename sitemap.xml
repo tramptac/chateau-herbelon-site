@@ -24,4 +24,6 @@
   <url><loc>https://www.chateaudherbelon.com/en/legal-notice/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.chateaudherbelon.com/mentions-legales/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.chateaudherbelon.com/en/legal-notice/"/></url>
   <url><loc>https://www.chateaudherbelon.com/confidentialite/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.chateaudherbelon.com/confidentialite/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.chateaudherbelon.com/en/privacy/"/></url>
   <url><loc>https://www.chateaudherbelon.com/en/privacy/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.chateaudherbelon.com/confidentialite/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.chateaudherbelon.com/en/privacy/"/></url>
+  <url><loc>https://www.chateaudherbelon.com/vent/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.chateaudherbelon.com/vent/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.chateaudherbelon.com/en/wind/"/></url>
+  <url><loc>https://www.chateaudherbelon.com/en/wind/</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.chateaudherbelon.com/vent/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.chateaudherbelon.com/en/wind/"/></url>
 </urlset>

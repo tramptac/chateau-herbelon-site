@@ -27,6 +27,7 @@ OG = {
     "contact": ("images/og/contact.jpg", "Le Château d’Herbelon vu du ciel, le parc et le lac"),
     "mentions": ("images/og/accueil.jpg", "Le Château d’Herbelon au-dessus du lac de Monteynard"),
     "confidentialite": ("images/og/accueil.jpg", "Le Château d’Herbelon au-dessus du lac de Monteynard"),
+    "vent": ("images/og/vent.jpg", "Le petit jeu de kite du château : le lac de Monteynard vu du ciel en pixel art, dans une console vert et lin"),
 }
 
 # vue -> (dossier, titre, description)
@@ -55,6 +56,8 @@ PAGES = {
         "Éditeur, hébergeur et informations légales du site du Château d’Herbelon."),
     "confidentialite": ("confidentialite", "Politique de confidentialité · Château d’Herbelon",
         "Comment le Château d’Herbelon traite les données envoyées par le formulaire de contact. Aucun cookie publicitaire ni de mesure d’audience."),
+    "vent": ("vent", "Le vent du lac de Monteynard en direct · Château d’Herbelon",
+        "Vent moyen, rafales et direction mesurés au lac de Monteynard, à deux pas du château, et un petit jeu de kite qui suit le vent réel."),
 }
 
 ASSET = re.compile(r'((?:src|href|poster|data-src|data-src-mobile|data-poster-end)=")((?:css|js|images|fonts|documents)/[^"]*|favicon\.ico(?:\?[^"]*)?|apple-touch-icon\.png(?:\?[^"]*)?|site\.webmanifest)"')
@@ -147,6 +150,8 @@ PAGES_EN = {
         "Publisher, host and legal information for the Château d’Herbelon website (in French)."),
     "confidentialite": ("en/privacy", "Privacy policy · Château d’Herbelon",
         "How the Château d’Herbelon handles data sent through the contact form. No advertising or analytics cookies (in French)."),
+    "vent": ("en/wind", "Live wind on Lake Monteynard · Château d’Herbelon",
+        "Average wind, gusts and direction measured on Lake Monteynard, a short walk from the château, and a little kite game that follows the real wind."),
 }
 
 OG_ALT_EN = {
@@ -162,10 +167,12 @@ OG_ALT_EN = {
     "contact": "Château d’Herbelon from the air, the grounds and the lake",
     "mentions": "Château d’Herbelon above Lake Monteynard",
     "confidentialite": "Château d’Herbelon above Lake Monteynard",
+    "vent": "The château’s little kite game: Lake Monteynard seen from above in pixel art, inside a green and linen console",
 }
 
 # textes alternatifs et libellés d'accessibilité, traduits pour les pages anglaises
 ATTR_EN = {
+    "Écran du jeu : le lac de Monteynard vu du ciel. Flèches gauche et droite pour tourner, bas pour cranter, espace pour sauter.": "Game screen: Lake Monteynard seen from above. Left and right arrows to turn, down to edge, space to jump.",
     "Photos de la suite Herbelon": "Photos of La suite Herbelon",
     "Marguerite": "Marguerite",
     "Capucine": "Capucine",
@@ -283,7 +290,7 @@ def build():
     html = SRC.read_text(encoding="utf-8")
     # versions des feuilles de style et du script : le navigateur recharge quand le fichier change
     import hashlib
-    for asset in ("css/site.css", "css/fonts.css", "js/site.js"):
+    for asset in ("css/site.css", "css/fonts.css", "js/site.js", "js/vent.js"):
         h = hashlib.sha1((ROOT / asset).read_bytes()).hexdigest()[:8]
         html = html.replace('"%s"' % asset, '"%s?v=%s"' % (asset, h))
     url_of = lambda lang, v: DOMAIN + "/" + (((PAGES if lang == "fr" else PAGES_EN)[v][0] + "/") if (PAGES if lang == "fr" else PAGES_EN)[v][0] else "")
