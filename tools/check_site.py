@@ -26,6 +26,7 @@ BANNED = {
     "baignade": "ne pas parler de baignade (le lac est interdit à la baignade)",
     "se baigner": "ne pas parler de baignade",
     "swimming": "ne pas parler de baignade",
+    "guinguette": "on ne parle plus de guinguette : « le bar », « le bar sous les arbres » (décision du 9/12)",
     "écrin": "mot à éviter",
     "havre de paix": "mot à éviter",
     "n’hésitez pas": "formule à éviter",

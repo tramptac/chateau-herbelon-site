@@ -19,7 +19,7 @@ OG = {
     "seminaires": ("images/og/seminaires.jpg", "La terrasse abritée du château, tables dressées face au lac de Monteynard"),
     "mariages": ("images/og/mariages.jpg", "Des tables rondes dressées pour un repas de mariage sur la pelouse du parc, sous les grands arbres"),
     "ete": ("images/og/ete.jpg", "Kitesurfs et wingfoils sur le lac de Monteynard, en contrebas du château"),
-    "restaurant": ("images/og/restaurant.jpg", "La guinguette du château un soir d’été, face au lac"),
+    "restaurant": ("images/og/restaurant.jpg", "Le bar du château un soir d’été, face au lac"),
     "proches": ("images/og/proches.jpg", "Le château à la tombée du jour, la tourelle éclairée"),
     "retraites": ("images/og/retraites.jpg", "Le lac de Monteynard au crépuscule, très calme"),
     "chateau": ("images/og/chateau.jpg", "La façade du Château d’Herbelon en automne"),
@@ -33,15 +33,15 @@ OG = {
 # vue -> (dossier, titre, description)
 PAGES = {
     "accueil": ("", "Château d’Herbelon, au bord du lac de Monteynard",
-        "Château de plus de 400 ans à 40 min de Grenoble. Séminaires, mariages, retraites ; l’été : hôtel, restaurant et guinguette au bord du lac."),
+        "Château de plus de 400 ans à 40 min de Grenoble. Séminaires, mariages, retraites ; l’été : hôtel, restaurant et bar au bord du lac."),
     "seminaires": ("seminaires", "Séminaire au vert près de Grenoble, face au lac · Château d’Herbelon",
         "Séminaire résidentiel ou journée d’étude en Isère, de 10 à 100 personnes, au bord du lac de Monteynard. Privatisation possible. Dès 85 € HT."),
     "mariages": ("mariages", "Mariage dans un château au bord du lac, Isère · Château d’Herbelon",
         "Le château à vous tout le week-end, jusqu’à 150 invités, 39 couchages. Dès 4 500 € en hiver. De septembre à juin, hiver compris."),
     "ete": ("ete", "Hôtel au bord du lac de Monteynard, juillet-août · Château d’Herbelon",
-        "13 chambres dans un château au bord du lac, restaurant et guinguette. Paddle, voile et wingfoil à deux pas. Animaux bienvenus."),
+        "13 chambres dans un château au bord du lac, restaurant et bar. Paddle, voile et wingfoil à deux pas. Animaux bienvenus."),
     "restaurant": ("restaurant", "Restaurant face au lac de Monteynard · Château d’Herbelon",
-        "En juillet et août, du jeudi au dimanche : la carte de notre chef sur la terrasse, un verre à la guinguette. Réservation par téléphone."),
+        "En juillet et août, du jeudi au dimanche : la carte de notre chef sur la terrasse, un verre sous les arbres. Réservation par téléphone."),
     "proches": ("entre-proches", "Louer un château pour un week-end en famille · Château d’Herbelon",
         "Le château rien qu’à vous, en famille ou entre amis : 39 couchages, le parc, le lac. Jusqu’à 39 personnes, dès 3 200 € le week-end."),
     "retraites": ("retraites", "Lieu de retraite privatisé au bord d’un lac · Château d’Herbelon",
@@ -69,7 +69,7 @@ JSONLD = {
             "@type": ["Hotel", "EventVenue"],
             "@id": DOMAIN + "/#chateau",
             "name": "Château d’Herbelon",
-            "description": "Château de plus de 400 ans au bord du lac de Monteynard, à 40 minutes au sud de Grenoble. De septembre à juin, séminaires de 10 à 100 personnes, et château privatisé pour les mariages, retraites et week-ends entre proches. En juillet et août : hôtel, restaurant et guinguette ouverts à tous.",
+            "description": "Château de plus de 400 ans au bord du lac de Monteynard, à 40 minutes au sud de Grenoble. De septembre à juin, séminaires de 10 à 100 personnes, et château privatisé pour les mariages, retraites et week-ends entre proches. En juillet et août : hôtel, restaurant et bar ouverts à tous.",
             "url": DOMAIN + "/",
             "telephone": "+33 4 58 00 88 95",
             "email": "contact@chateaudherbelon.com",
@@ -95,7 +95,7 @@ JSONLD = {
         {
             "@type": "Restaurant",
             "@id": DOMAIN + "/restaurant/#restaurant",
-            "name": "Restaurant et guinguette du Château d’Herbelon",
+            "name": "Restaurant du Château d’Herbelon",
             "url": DOMAIN + "/restaurant/",
             "telephone": "+33 4 58 00 88 95",
             "servesCuisine": "Cuisine française de saison, produits locaux",
@@ -127,15 +127,15 @@ def keep_view(html, view):
 # pages anglaises : (dossier, titre, description)
 PAGES_EN = {
     "accueil": ("en", "Château d’Herbelon, a château on Lake Monteynard near Grenoble",
-        "A 400-year-old château 40 minutes from Grenoble. Offsites, weddings and retreats; in summer, a hotel, restaurant and guinguette by the lake."),
+        "A 400-year-old château 40 minutes from Grenoble. Offsites, weddings and retreats; in summer, a hotel, restaurant and bar by the lake."),
     "seminaires": ("en/offsites", "Team offsite by a lake near Grenoble, French Alps · Château d’Herbelon",
         "Overnight offsite or day meeting in the French Alps: a château for your team, 10 to 100 people, on Lake Monteynard. Exclusive use available. From €85 excl. VAT."),
     "mariages": ("en/weddings", "Lakeside château wedding venue, French Alps · Château d’Herbelon",
         "The château for the whole weekend, up to 150 guests, sleeps 39. From €4,500 in winter. Weddings from September to June."),
     "ete": ("en/summer", "Château hotel on Lake Monteynard, July–August · Château d’Herbelon",
-        "13 rooms in a château above the lake, restaurant and guinguette. Kitesurfing, wing foiling and paddleboarding next door. Pets welcome."),
-    "restaurant": ("en/restaurant", "Restaurant and guinguette facing Lake Monteynard · Château d’Herbelon",
-        "Thursday to Sunday in July and August: our chef’s menu on the terrace and drinks at the guinguette, open to everyone. Book by phone."),
+        "13 rooms in a château above the lake, restaurant and bar. Kitesurfing, wing foiling and paddleboarding next door. Pets welcome."),
+    "restaurant": ("en/restaurant", "Restaurant and bar facing Lake Monteynard · Château d’Herbelon",
+        "Thursday to Sunday in July and August: our chef’s menu on the terrace and drinks under the trees, open to everyone. Book by phone."),
     "proches": ("en/family-weekends", "Rent a château for a family weekend near Grenoble · Château d’Herbelon",
         "The château all to yourselves with family or friends: sleeps 39, grounds running down to the lake. Up to 39 people, from €3,200 a weekend."),
     "retraites": ("en/retreats", "Exclusive-use retreat venue on a lake in the Alps · Château d’Herbelon",
@@ -159,7 +159,7 @@ OG_ALT_EN = {
     "seminaires": "The château’s covered terrace, tables laid facing Lake Monteynard",
     "mariages": "Round tables set for a wedding meal on the lawn, under the tall trees of the grounds",
     "ete": "Kitesurfers and wing foilers on Lake Monteynard below the château",
-    "restaurant": "The château’s guinguette on a summer evening, facing the lake",
+    "restaurant": "The château’s bar on a summer evening, facing the lake",
     "proches": "The château at dusk, the turret lit up",
     "retraites": "Lake Monteynard at dusk, perfectly still",
     "chateau": "The façade of Château d’Herbelon in autumn",
@@ -206,7 +206,7 @@ ATTR_EN = {
     "Kitesurfs et wingfoils sur le lac turquoise, un après-midi de vent": "Kitesurfers and wing foilers on the turquoise lake on a windy afternoon",
     "La façade du château en automne, la vigne vierge rouge sur la tourelle": "The château façade in autumn, red Virginia creeper on the turret",
     "La façade en automne, la vigne vierge rouge, des amis devant la porte": "The façade in autumn with red Virginia creeper, friends by the door",
-    "La guinguette un soir d’été, tables sous la tonnelle face au lac": "The guinguette on a summer evening, tables under the pergola facing the lake",
+    "Le bar un soir d’été, tables sous la tonnelle face au lac": "The bar on a summer evening, tables under the pergola facing the lake",
     "La terrasse abritée face au lac, pour les pauses et les déjeuners": "The covered terrace facing the lake, for breaks and lunches",
     "La terrasse au petit matin, la brume sur le lac et les sommets au loin": "The terrace at dawn, mist on the lake and peaks in the distance",
     "La tourelle du château couverte de lierre, le lac au loin": "The château’s ivy-covered turret, the lake in the distance",
@@ -332,7 +332,7 @@ def build():
             if lang == "en":
                 for node in ld["@graph"]:
                     if node.get("@id", "").endswith("#chateau"):
-                        node["description"] = "A château over 400 years old on Lake Monteynard, 40 minutes south of Grenoble, France. From September to June it hosts offsites for 10 to 100 people, and is booked whole for weddings, retreats and family weekends. In July and August: hotel, restaurant and guinguette open to all."
+                        node["description"] = "A château over 400 years old on Lake Monteynard, 40 minutes south of Grenoble, France. From September to June it hosts offsites for 10 to 100 people, and is booked whole for weddings, retreats and family weekends. In July and August: hotel, restaurant and bar open to all."
             blocks = [ld]
             fq = faq_jsonld(out)
             if fq:

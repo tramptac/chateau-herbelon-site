@@ -46,6 +46,7 @@ Ces consignes valent pour **chaque modification**, même minime (une phrase, une
 - Nom unique : « Château d’Herbelon ». « HAPPY SHELTER HERBELON » seulement dans les mentions légales. Plus de coliving ni de coworking.
 - Hôtel non classé : n’afficher aucune étoile.
 - Séminaires : le château **n’est pas privatisé par défaut**, mais le groupe y est le plus souvent seul (on évite d’accueillir plusieurs groupes à la fois) ; la privatisation complète, qui le garantit, se demande et se chiffre dans le devis (décision d’Étienne du 30/11). Mariages, retraites et week-ends entre proches restent privatisés. Sur l’accueil, on garde « Rien qu’à vous de septembre à juin ».
+- Plus jamais « guinguette », nulle part (site, fiches, plaquettes, réseaux) : on dit « le bar », « le bar sous les arbres », « restaurant et bar » (décision d’Étienne du 9/12).
 - Cheminée : on peut parler de la grande cheminée du salon, mais pas d’un feu allumé (« au coin du feu », « feu qui crépite ») : elle n’est pas allumée pour le moment (30/11).
 - Ton : direct, concret, chaleureux, vouvoiement. Mots à éviter : niché, écrin, havre de paix, cadre exceptionnel, unique, prestigieux, magique, « n’hésitez pas », « chez des amis ».
 - Ne jamais publier l’adresse e-mail personnelle d’Étienne : seulement contact@chateaudherbelon.com.

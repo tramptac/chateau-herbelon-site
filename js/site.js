@@ -386,3 +386,17 @@
   estimate();
   loadSirvoy();
 })();
+
+/* Vent du lac en direct, dans les liens vers la page « Le vent du lac » (balise OpenWindMap n° 1506 du club SRVG) */
+(function () {
+  var els = document.querySelectorAll(".vent-live");
+  if (!els.length || !window.fetch) return;
+  var en = document.documentElement.lang === "en";
+  var D = en ? ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSW","SW","WSW","W","WNW","NW","NNW"] : ["N","NNE","NE","ENE","E","ESE","SE","SSE","S","SSO","SO","OSO","O","ONO","NO","NNO"];
+  fetch("https://api.pioupiou.fr/v1/live/1506", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) {
+    var m = j.data.measurements, age = (Date.now() - Date.parse(m.date)) / 60000;
+    if (j.data.status.state !== "on" || age > 90 || m.wind_speed_avg == null) return;
+    var h = ((m.wind_heading % 360) + 360) % 360, txt = Math.round(m.wind_speed_avg) + " km/h " + D[Math.round(h / 22.5) % 16];
+    els.forEach(function (e) { e.textContent = txt; });
+  }).catch(function () {});
+})();
