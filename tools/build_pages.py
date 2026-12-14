@@ -90,7 +90,7 @@ JSONLD = {
                 {"@type": "LocationFeatureSpecification", "name": "Salles de séminaire", "value": True},
                 {"@type": "LocationFeatureSpecification", "name": "Parking gratuit", "value": True}
             ],
-            "sameAs": ["https://www.instagram.com/chateaudherbelon/", "https://www.facebook.com/Chateaudherbelon/"]
+            "sameAs": ["https://www.instagram.com/chateaudherbelon/", "https://www.facebook.com/Chateaudherbelon/", "https://maps.google.com/?cid=16807406406001324926"]
         },
         {
             "@type": "Restaurant",
