@@ -779,3 +779,52 @@ html[lang="en"] .door-verb { font-size: min(2.25rem, 13.6cqi); }
 .vent-card-body { display: flex; flex-direction: column; gap: 6px; }
 .vent-card-kicker { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: .9rem; color: var(--summer); }
 .vent-card-title { font: 500 1.35rem/1.2 var(--f-display); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+/* ---------- Page Les archives (vue archives, js/archives.js) ---------- */
+.ar-head { max-width: 50em; }
+.ar-credit { color: var(--soft); font-size: 0.95rem; max-width: 46em; }
+.ar-credit a, .ar-foot a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.ar-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.ar-doc { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; height: 100%; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-card); color: var(--ink); text-decoration: none; }
+.ar-doc:hover { border-color: var(--ink); }
+.ar-doc[aria-current="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.ar-doc[aria-current="true"] small { color: var(--accent-ink); opacity: 0.85; }
+.ar-no { grid-row: span 2; font-family: var(--f-display); font-size: 2rem; line-height: 1; opacity: 0.55; }
+.ar-doc b { font-family: var(--f-display); font-weight: 500; font-size: 1.3rem; line-height: 1.1; }
+.ar-doc small { font-size: 0.88rem; line-height: 1.4; color: var(--soft); }
+.ar-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18em); gap: 12px 40px; align-items: end; margin-bottom: 22px; }
+.ar-meta { color: var(--soft); font-size: 0.9rem; margin-bottom: 6px; }
+.ar-why { margin-top: 10px; max-width: 44em; }
+.ar-lang { color: var(--soft); font-size: 0.88rem; }
+.ar-tabs { display: none; gap: 6px; margin-bottom: 12px; }
+.ar-tabs button { flex: 1; min-height: 44px; border: 1px solid var(--ink); background: transparent; color: var(--ink); border-radius: var(--r-btn); font: inherit; font-size: 0.92rem; cursor: pointer; }
+.ar-tabs button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.ar-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.ar-col { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-card); padding: 16px 18px 20px; }
+.ar-col[data-c="photo"] { position: sticky; top: 90px; }
+.ar-h { font-family: var(--f-display); font-weight: 500; font-size: 1.45rem; margin-bottom: 10px; }
+.ar-pages { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.ar-pages button { min-width: 44px; min-height: 36px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: var(--r-btn); font: inherit; font-size: 0.85rem; cursor: pointer; }
+.ar-pages button[aria-current="true"] { background: var(--summer-strong); border-color: var(--summer-strong); color: #fff; }
+.ar-fig { margin: 0; }
+.ar-fig img { width: 100%; height: auto; max-height: calc(100vh - 230px); object-fit: contain; display: block; background: var(--tint); cursor: zoom-in; }
+.ar-fig figcaption { font-size: 0.8rem; color: var(--soft); margin-top: 8px; }
+.ar-lit { font-size: 0.95rem; line-height: 1.7; }
+.ar-note { color: var(--soft); font-style: italic; }
+.ar-q { background: var(--summer); padding: 0 2px; }
+.ar-lit del { opacity: 0.6; }
+.ar-mod { font-family: var(--f-display); font-size: 1.15rem; line-height: 1.5; }
+.ar-mod p { margin: 0 0 0.8em; max-width: none; }
+.ar-mod ul { padding-left: 1.1em; margin: 0 0 0.8em; }
+.ar-foot { margin-top: 28px; color: var(--soft); max-width: 46em; }
+.ar-link { margin-top: clamp(24px, 3vw, 36px); }
+@media (max-width: 980px) {
+  .ar-top { grid-template-columns: minmax(0, 1fr); }
+  .ar-tabs { display: flex; }
+  .ar-cols { grid-template-columns: minmax(0, 1fr); }
+  .ar-col[data-c="photo"] { position: static; }
+  .ar-fig img { max-height: none; }
+  .ar-cols[data-show="photo"] .ar-col:not([data-c="photo"]),
+  .ar-cols[data-show="lit"] .ar-col:not([data-c="lit"]),
+  .ar-cols[data-show="mod"] .ar-col:not([data-c="mod"]) { display: none; }
+}
