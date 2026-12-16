@@ -35,3 +35,7 @@
 # Ancienne page d'événement -> accueil
 /general-clean                          /                 301
 /en/general-clean                       /en/              301
+/archives/ /le-chateau/ 302
+/archives /le-chateau/ 302
+/en/archives/ /en/the-chateau/ 302
+/en/archives /en/the-chateau/ 302

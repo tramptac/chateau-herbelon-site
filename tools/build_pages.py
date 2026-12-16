@@ -59,8 +59,6 @@ PAGES = {
         "Comment le Château d’Herbelon traite les données envoyées par le formulaire de contact. Aucun cookie publicitaire ni de mesure d’audience."),
     "vent": ("vent", "Le vent du lac de Monteynard en direct · Château d’Herbelon",
         "Vent moyen, rafales et direction mesurés au lac de Monteynard, à deux pas du château, et un petit jeu de kite qui suit le vent réel."),
-    "archives": ("archives", "Les archives du château, de 1647 à 1810 · Château d’Herbelon",
-        "Dix documents anciens du Château d’Herbelon, page par page : la photo, la transcription et le français moderne. Archives départementales de l’Isère, fonds 10 J."),
 }
 
 ASSET = re.compile(r'((?:src|href|poster|data-src|data-src-mobile|data-poster-end)=")((?:css|js|images|fonts|documents)/[^"]*|favicon\.ico(?:\?[^"]*)?|apple-touch-icon\.png(?:\?[^"]*)?|site\.webmanifest)"')
@@ -155,8 +153,6 @@ PAGES_EN = {
         "How the Château d’Herbelon handles data sent through the contact form. No advertising or analytics cookies (in French)."),
     "vent": ("en/wind", "Live wind on Lake Monteynard · Château d’Herbelon",
         "Average wind, gusts and direction measured on Lake Monteynard, a short walk from the château, and a little kite game that follows the real wind."),
-    "archives": ("en/archives", "The château’s archives, 1647 to 1810 · Château d’Herbelon",
-        "Ten old documents about Château d’Herbelon, page by page: photo, transcription and modern French. From the Archives départementales de l’Isère."),
 }
 
 OG_ALT_EN = {

@@ -5,3 +5,8 @@ src/
 tools/
 .github/
 .gitignore
+# Trame de la page Les archives, non publiée (16/12)
+documents/archives.json
+images/archives/
+js/archives.js
+images/og/archives.jpg
