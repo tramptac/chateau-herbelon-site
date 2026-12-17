@@ -638,7 +638,8 @@ html[lang="en"] .door-verb { font-size: min(2.25rem, 13.6cqi); }
   .rooms-table tbody th { flex: 1 0 100%; min-width: 0; margin-bottom: 2px; }
   .rooms-table td.n:not(.price) { font-weight: 500; color: var(--ink); }
   .rooms-table td, .rooms-table td:last-child { font-size: 0.9rem; color: var(--soft); }
-  .rooms-table td:nth-child(2)::after, .rooms-table td:nth-child(3)::after, .rooms-table td:nth-child(4)::after { content: ","; }
+  .rooms-table td:nth-child(3) { flex: 1 0 100%; }
+  .rooms-table td:nth-child(4)::after { content: ","; }
   .rooms-table td:nth-child(4) { text-transform: lowercase; }
   .rooms-table td:nth-child(4)::before { content: "vue "; }
   html[lang="en"] .rooms-table td:nth-child(4)::before { content: none; }
@@ -708,6 +709,8 @@ html[lang="en"] .door-verb { font-size: min(2.25rem, 13.6cqi); }
 .specimen-facts div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 12px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
 .specimen-facts dt { font-size: 0.85rem; font-weight: 500; color: var(--soft); }
 .specimen-facts dd { margin: 0; font-size: 0.95rem; }
+/* Un lit par ligne ; la suite d'une ligne longue est en retrait */
+.bed { display: block; padding-left: 0.9em; text-indent: -0.9em; }
 .specimen-story { margin-top: 16px; font-size: 0.95rem; line-height: 1.6; color: var(--soft); max-width: none; }
 .cta-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 @media (max-width: 860px) {
